@@ -24,6 +24,7 @@ class AuthServices {
         password: password,
         email: normalizedEmail,
         data: {'username': normalizedUsername, 'full_name': normalizedFullName},
+        emailRedirectTo: 'ootdmate://login-callback',
       );
 
       // Supabase mengembalikan user dengan identities kosong jika email sudah ada (Email Enumeration Protection)
