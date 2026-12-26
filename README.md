@@ -1,4 +1,4 @@
-# OOTDMate - Smart Virtual Wardrobe (Frontend)
+# OOTDMate - AI Based Outfit Recommendation App
 
 OOTDMate is an intelligent virtual wardrobe application designed to help users manage their clothing collections and generate Outfit of the Day (OOTD) recommendations using visual similarity-based AI.
 
